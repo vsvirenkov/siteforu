@@ -13,7 +13,7 @@ export default function OrderForm({ selectedTemplate }: OrderFormProps) {
     email: '',
     website: '',
     colors: '',
-    packageType: 'basic',
+    packageType: 'standard',
     comments: '',
   })
   const [loading, setLoading] = useState(false)
@@ -56,7 +56,7 @@ export default function OrderForm({ selectedTemplate }: OrderFormProps) {
         email: '',
         website: '',
         colors: '',
-        packageType: 'basic',
+        packageType: 'standard',
         comments: '',
       })
     } catch {
@@ -171,39 +171,23 @@ export default function OrderForm({ selectedTemplate }: OrderFormProps) {
         </div>
       </div>
 
-      {/* Группа: цвета + пакет */}
-      <div className="grid grid-cols-1 sm:grid-cols-2 gap-4">
-        <div>
-          <label htmlFor="colors" className="block text-sm font-medium text-gray-700">
-            Предпочитаемые цвета
-          </label>
-          <input
-            type="text"
-            name="colors"
-            id="colors"
-            placeholder="синий, белый, серый"
-            value={formData.colors}
-            onChange={handleChange}
-            className="mt-1 block w-full px-3 py-2 text-sm border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
-          />
-        </div>
+      <div>
+        <label htmlFor="colors" className="block text-sm font-medium text-gray-700">
+          Предпочитаемые цвета
+        </label>
+        <input
+          type="text"
+          name="colors"
+          id="colors"
+          placeholder="синий, белый, серый"
+          value={formData.colors}
+          onChange={handleChange}
+          className="mt-1 block w-full px-3 py-2 text-sm border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
+        />
+      </div>
 
-        <div>
-          <label htmlFor="packageType" className="block text-sm font-medium text-gray-700">
-            Пакет услуг *
-          </label>
-          <select
-            name="packageType"
-            id="packageType"
-            value={formData.packageType}
-            onChange={handleChange}
-            className="mt-1 block w-full px-3 py-2 text-sm border border-gray-300 rounded-md shadow-sm focus:ring-blue-500 focus:border-blue-500"
-          >
-            <option value="basic">Базовый (10 000 ₽)</option>
-            <option value="standard">Стандарт (20 000 ₽)</option>
-            <option value="premium">Премиум (30 000 ₽)</option>
-          </select>
-        </div>
+      <div className="bg-blue-50 border border-blue-200 rounded-md p-3 text-sm text-blue-800">
+        Пакет: <span className="font-semibold">Сайт под ключ — 20 000 ₽</span> (домен, хостинг на год и SSL включены)
       </div>
 
       <div>

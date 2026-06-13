@@ -20,7 +20,7 @@ export default function Home() {
                   href="#packages"
                   className="w-full flex items-center justify-center px-8 py-3 border border-transparent text-base font-medium rounded-md text-white bg-blue-600 hover:bg-blue-700 md:py-4 md:text-lg md:px-10"
                 >
-                  Выбрать пакет
+                  Заказать сайт
                 </a>
               </div>
               <div className="mt-3 sm:mt-0 sm:ml-3">
@@ -67,20 +67,24 @@ export default function Home() {
 
       {/* Packages Section */}
       <section id="packages" className="py-16 bg-white">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="text-center">
-            <h2 className="text-3xl font-extrabold text-gray-900">Пакеты услуг</h2>
+            <h2 className="text-3xl font-extrabold text-gray-900">Оптимальное решение</h2>
             <p className="mt-4 text-lg text-gray-500">
-              Выберите подходящий пакет для вашего проекта
+              Всё необходимое для запуска сайта в одном пакете
             </p>
           </div>
-          <div className="mt-10 grid grid-cols-1 gap-8 sm:grid-cols-2 lg:grid-cols-3">
-            {/* Базовый */}
-            <div className="bg-gray-50 p-8 rounded-lg shadow hover:shadow-lg transition-shadow">
-              <h3 className="text-2xl font-bold text-gray-900">Базовый</h3>
-              <p className="mt-4 text-gray-500">Простой сайт без домена и хостинга</p>
+          <div className="mt-10">
+            <div className="bg-blue-50 p-8 rounded-lg shadow-lg border-2 border-blue-500 relative">
+              <div className="absolute -top-3 left-1/2 transform -translate-x-1/2">
+                <span className="bg-blue-500 text-white text-xs font-bold px-3 py-1 rounded-full">
+                  Рекомендуем
+                </span>
+              </div>
+              <h3 className="text-2xl font-bold text-gray-900">Сайт под ключ</h3>
+              <p className="mt-4 text-gray-500">Сайт с доменом, хостингом и SSL — всё включено</p>
               <p className="mt-8">
-                <span className="text-4xl font-bold text-gray-900">10 000 ₽</span>
+                <span className="text-4xl font-bold text-gray-900">20 000 ₽</span>
               </p>
               <ul className="mt-6 space-y-4">
                 <li className="flex items-center">
@@ -94,32 +98,6 @@ export default function Home() {
                 <li className="flex items-center">
                   <span className="text-green-500">✓</span>
                   <span className="ml-2 text-gray-500">Форма обратной связи</span>
-                </li>
-              </ul>
-              <a
-                href="/dashboard"
-                className="mt-8 w-full flex justify-center py-2 px-4 border border-blue-600 rounded-md text-sm font-medium text-blue-600 hover:bg-blue-50 transition-colors"
-              >
-                Заказать
-              </a>
-            </div>
-
-            {/* Стандарт */}
-            <div className="bg-blue-50 p-8 rounded-lg shadow-lg border-2 border-blue-500 relative">
-              <div className="absolute -top-3 left-1/2 transform -translate-x-1/2">
-                <span className="bg-blue-500 text-white text-xs font-bold px-3 py-1 rounded-full">
-                  Популярный
-                </span>
-              </div>
-              <h3 className="text-2xl font-bold text-gray-900">Стандарт</h3>
-              <p className="mt-4 text-gray-500">Сайт с доменом и хостингом</p>
-              <p className="mt-8">
-                <span className="text-4xl font-bold text-gray-900">20 000 ₽</span>
-              </p>
-              <ul className="mt-6 space-y-4">
-                <li className="flex items-center">
-                  <span className="text-green-500">✓</span>
-                  <span className="ml-2 text-gray-500">Все из Базового</span>
                 </li>
                 <li className="flex items-center">
                   <span className="text-green-500">✓</span>
@@ -137,39 +115,6 @@ export default function Home() {
               <a
                 href="/dashboard"
                 className="mt-8 w-full flex justify-center py-2 px-4 border border-transparent rounded-md text-sm font-medium text-white bg-blue-600 hover:bg-blue-700 transition-colors"
-              >
-                Заказать
-              </a>
-            </div>
-
-            {/* Премиум */}
-            <div className="bg-gray-50 p-8 rounded-lg shadow hover:shadow-lg transition-shadow">
-              <h3 className="text-2xl font-bold text-gray-900">Премиум</h3>
-              <p className="mt-4 text-gray-500">Расширенный сайт с поддержкой</p>
-              <p className="mt-8">
-                <span className="text-4xl font-bold text-gray-900">30 000 ₽</span>
-              </p>
-              <ul className="mt-6 space-y-4">
-                <li className="flex items-center">
-                  <span className="text-green-500">✓</span>
-                  <span className="ml-2 text-gray-500">Все из Стандарт</span>
-                </li>
-                <li className="flex items-center">
-                  <span className="text-green-500">✓</span>
-                  <span className="ml-2 text-gray-500">Интеграция с соцсетями</span>
-                </li>
-                <li className="flex items-center">
-                  <span className="text-green-500">✓</span>
-                  <span className="ml-2 text-gray-500">SEO оптимизация</span>
-                </li>
-                <li className="flex items-center">
-                  <span className="text-green-500">✓</span>
-                  <span className="ml-2 text-gray-500">Поддержка 6 месяцев</span>
-                </li>
-              </ul>
-              <a
-                href="/dashboard"
-                className="mt-8 w-full flex justify-center py-2 px-4 border border-blue-600 rounded-md text-sm font-medium text-blue-600 hover:bg-blue-50 transition-colors"
               >
                 Заказать
               </a>
